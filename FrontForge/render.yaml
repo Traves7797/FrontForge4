@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: bsit-2a-frontforge
+    env: python
+    branch: main
+    buildCommand: ""
+    startCommand: python app.py
+    publishPath: .

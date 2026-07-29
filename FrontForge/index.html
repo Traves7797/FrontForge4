@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="FrontForge 2026 is a futuristic technology event experience for builders, creatives, and innovators." />
+    <title>FrontForge 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+
+    <div class="progress-bar" aria-hidden="true"></div>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="FrontForge home">
+        <img src="assets/icons/logo.svg" alt="FrontForge logo" />
+        <span>FrontForge</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#team">Team</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Future of digital experiences</p>
+            <h1>FrontForge <span>2026</span></h1>
+            <p class="typing-line">
+              <span class="typed-text"></span>
+              <span class="cursor">|</span>
+            </p>
+            <p class="hero-copy">
+              Join a high-impact summit of engineers, designers, and visionary founders building the next wave of immersive technology.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Reserve your pass</a>
+              <a class="btn btn-secondary" href="#schedule">Explore agenda</a>
+            </div>
+            <ul class="hero-highlights">
+              <li><i class="fa-solid fa-bolt"></i> 48 speakers</li>
+              <li><i class="fa-solid fa-globe"></i> Hybrid access</li>
+              <li><i class="fa-solid fa-sparkles"></i> Immersive labs</li>
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="hero-card">
+              <img src="assets/images/hero-visual.svg" alt="Abstract futuristic event illustrated scene" />
+              <div class="hero-badge">Nov 19–21 • Seattle</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="container about-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">What to expect</p>
+            <h2>Built for curious minds shaping tomorrow.</h2>
+            <p>
+              FrontForge is where bold stories, breakthrough tools, and future-focused communities converge in a single luminous experience.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <div class="about-list">
+              <div>
+                <i class="fa-solid fa-microchip"></i>
+                <h3>Emerging tech demos</h3>
+                <p>Explore AI, XR, and sustainable platforms in live product showcases.</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-users"></i>
+                <h3>Creator community</h3>
+                <p>Meet founders, designers, and engineers building thoughtful digital products.</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Launch-ready insights</h3>
+                <p>Leave with practical frameworks, actionable ideas, and felt momentum.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Core experience</p>
+            <h2>Everything designed to accelerate your next bold idea.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="card reveal">
+              <i class="fa-solid fa-layer-group"></i>
+              <h3>Immersive workshops</h3>
+              <p>Hands-on sessions that blend strategy, design systems, and rapid prototyping.</p>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <h3>Future-forward talks</h3>
+              <p>Hear from global leaders redefining how people interact with intelligent products.</p>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-shield-halved"></i>
+              <h3>Secure networking</h3>
+              <p>Meaningful meetups, private lounges, and curated introductions built around trust.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="schedule">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Event schedule</p>
+            <h2>A three-day flow of signal, energy, and momentum.</h2>
+          </div>
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <span>Day 01</span>
+              <h3>Launch & Studio Sessions</h3>
+              <p>Kick off with visionary keynotes, community lounges, and interactive design critiques.</p>
+            </div>
+            <div class="timeline-item">
+              <span>Day 02</span>
+              <h3>Build Lab & Product Expo</h3>
+              <p>Roll into rapid prototyping sprints, startup showcases, and hands-on AI demos.</p>
+            </div>
+            <div class="timeline-item">
+              <span>Day 03</span>
+              <h3>Future Summit & Awards</h3>
+              <p>Wrap with masterclasses, closing keynotes, and the FrontForge recognition ceremony.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="team">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Speakers & team</p>
+            <h2>Meet the architects behind the experience.</h2>
+          </div>
+          <div class="team-grid">
+            <article class="team-card reveal">
+              <div class="team-avatar">
+                <img src="assets/images/speaker-1.svg" alt="Portrait of BSIT 2A student" />
+                <span class="team-badge"><i class="fa-solid fa-user-astronaut"></i></span>
+              </div>
+              <h3>BSIT 2A Student</h3>
+              <p>Programmer</p>
+            </article>
+          </div>
+          <p class="team-credit reveal">BSIT 2A FRONTFORGE</p>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="gallery">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Gallery</p>
+            <h2>Peek into the energy, visuals, and atmosphere.</h2>
+          </div>
+          <div class="gallery-layout">
+            <div class="gallery-grid reveal">
+              <div class="gallery-card"><img src="assets/images/gallery-1.svg" alt="Neon stage atmosphere" /></div>
+              <div class="gallery-card"><img src="assets/images/gallery-2.svg" alt="Interactive showcase installation" /></div>
+              <div class="gallery-card"><img src="assets/images/gallery-3.svg" alt="Community meetup at the event" /></div>
+            </div>
+            <div class="slider reveal" aria-label="Featured highlights slider">
+              <div class="slides">
+                <div class="slide active">
+                  <img src="assets/images/gallery-1.svg" alt="Neon stage atmosphere" />
+                </div>
+                <div class="slide">
+                  <img src="assets/images/gallery-2.svg" alt="Interactive showcase installation" />
+                </div>
+                <div class="slide">
+                  <img src="assets/images/gallery-3.svg" alt="Community meetup at the event" />
+                </div>
+              </div>
+              <div class="slider-controls">
+                <button class="slider-btn" data-action="prev" aria-label="Previous slide"><i class="fa-solid fa-arrow-left"></i></button>
+                <div class="slider-dots" role="tablist"></div>
+                <button class="slider-btn" data-action="next" aria-label="Next slide"><i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stats-section">
+        <div class="container stats-grid">
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="1200">0</h3>
+            <p>Attendees</p>
+          </div>
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="28">0</h3>
+            <p>Workshops</p>
+          </div>
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="94">0</h3>
+            <p>Global partners</p>
+          </div>
+          <div class="stat-card reveal">
+            <h3 class="counter" data-target="4">0</h3>
+            <p>City editions</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Voices from the community</p>
+            <h2>What past attendees say about FrontForge.</h2>
+          </div>
+          <div class="testimonial-card reveal">
+            <div class="testimonial-track">
+              <article class="testimonial active">
+                <p>“The energy, pacing, and networking felt world-class. I left with new collaborators and a clearer vision.”</p>
+                <strong>— Lena Ortiz, Product Lead</strong>
+              </article>
+              <article class="testimonial">
+                <p>“The talks were sharp, practical, and genuinely inspiring. It felt like a catalyst for the next season of our work.”</p>
+                <strong>— Niles Park, Creative Technologist</strong>
+              </article>
+              <article class="testimonial">
+                <p>“FrontForge balanced innovation with humanity. Every conversation felt intentional and high-value.”</p>
+                <strong>— Amina Yusuf, Founder</strong>
+              </article>
+            </div>
+            <div class="testimonial-controls">
+              <button class="slider-btn" data-testimonial="prev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+              <div class="testimonial-dots"></div>
+              <button class="slider-btn" data-testimonial="next" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <div class="container faq-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Frequently asked</p>
+            <h2>Everything you need to know before you arrive.</h2>
+          </div>
+          <div class="faq-list reveal">
+            <div class="faq-item active">
+              <button class="faq-question" aria-expanded="true">
+                What is included with a pass?
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Your pass includes event access, session recordings, lounge networking, and meal vouchers.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Is the event suitable for first-time attendees?
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Absolutely. The event is welcoming to builders of all levels and includes guided experiences for newcomers.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Can I attend remotely?
+                <i class="fa-solid fa-plus"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Yes. FrontForge offers a hybrid livestream experience with interactive Q&A and community access.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Share your thoughts</p>
+            <h2>Leave a comment about the BSIT 2A FrontForge experience.</h2>
+          </div>
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <label>
+              Comment
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send comment</button>
+            <p class="form-message" id="formMessage" role="status"></p>
+          </form>
+          <div class="comment-board reveal" id="commentBoard">
+            <div class="comment-header">
+              <h3>Comments</h3>
+              <p>Manage comments instantly with create, read, update, and delete actions.</p>
+            </div>
+            <div id="commentList" class="comment-list"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>© <span id="year"></span> BSIT-2A FrontForge. Designed to inspire the future.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
